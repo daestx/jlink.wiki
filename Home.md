@@ -18,7 +18,10 @@ Usually, pin SWO (Serial Wire Output) trace port is not required for SWD communi
 Further information can be found on Seggers' website.
 https://www.segger.com/products/debug-probes/j-link/technology/interface-description/
 
-To connect the adapter to the target hardware, I decided to use a TagConnect cable for my applications. Although these cables are not cheap, they offer two distinct advantages. First, you don't have to solder a connector on the target hardware. This saves a few cents with each PCB. Secondly, the required footprint on the PCB is quite small, especially for the connector variant without legs.
+To connect the adapter to the target hardware, I decided to use a TagConnect cable for my applications. Although these cables are not cheap, they offer two distinct advantages. First, you don't have to solder a connector on the target hardware. This saves a few cents with each PCB. Secondly, the required footprint on the PCB is quite small, especially for the connector variant without legs. More information about the TagConnect cables can be found here:
+https://www.tag-connect.com/product/tc2030-idc-nl
+https://www.tag-connect.com/product/tc2030-idc-6-pin-tag-connect-plug-of-nails-spring-pin-cable-with-legs
+
 
 The following circuit diagram shows how the connection must be wired on the target hardware.
 
@@ -28,6 +31,12 @@ You can also find an Altium PCB library in the file repository. The library cont
 ![image](https://user-images.githubusercontent.com/93374366/219879287-8025b10a-6fe2-400e-abd1-5ebbe936be08.png)
 
 ## 2. Using a Segger J-Link to program a ST Nucleo board
+A 6 pin female connector can be soldered into P3 of the adapter. This is then to be connected to the SWD connector of a Nucleo board. The pinout of the SWD connector is described in the table above. Furthermore, it must be checked whether pin 1 (VDD_Target) is assigned on the Nucleo Board. This is not the case with my board (Nucleo-F030R8). In this case you can use P1 on the adapter and connect a cable from there to a 3V3 connector, for example on the POWER connector. If the controller is to be programmed on the Nucleo board, the two jumpers in the connector marked orange must be set.
+
+![image](https://user-images.githubusercontent.com/93374366/219882399-55a23a80-b471-46d3-a0c0-a6f59e2fe2af.png)
+
+## 3. Using a ST Nucleo board as a ST-Link debugger
+If the jumpers on the orange marked connector are open, the Nucleo board can be used as a debugger. To do this, plug the adapter into the Nucleo board at P3 and connect the TagConnect cable to the target hardware.
 
 
 
