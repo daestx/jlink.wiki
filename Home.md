@@ -38,7 +38,7 @@ A 6 pin female connector can be soldered into P3 of the adapter. This is then to
 ![image](https://user-images.githubusercontent.com/93374366/219882399-55a23a80-b471-46d3-a0c0-a6f59e2fe2af.png)
 
 ## 3. Using a ST Nucleo board as a ST-Link debugger
-If the jumpers on the orange marked connector are open, the Nucleo board can be used as a debugger. To do this, plug the adapter into the Nucleo board at P3 and connect the TagConnect cable to the target hardware.
+If the jumpers on the orange marked connector are open, the Nucleo board can be used as a debugger. To do this, plug the adapter connectro at P3 into the Nucleo board and connect the TagConnect cable to the target hardware.
 
 
 
