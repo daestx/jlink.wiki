@@ -19,7 +19,9 @@ Further information can be found on Seggers' website.
 https://www.segger.com/products/debug-probes/j-link/technology/interface-description/
 
 To connect the adapter to the target hardware, I decided to use a TagConnect cable for my applications. Although these cables are not cheap, they offer two distinct advantages. First, you don't have to solder a connector on the target hardware. This saves a few cents with each PCB. Secondly, the required footprint on the PCB is quite small, especially for the connector variant without legs. More information about the TagConnect cables can be found here:
+
 https://www.tag-connect.com/product/tc2030-idc-nl
+
 https://www.tag-connect.com/product/tc2030-idc-6-pin-tag-connect-plug-of-nails-spring-pin-cable-with-legs
 
 
